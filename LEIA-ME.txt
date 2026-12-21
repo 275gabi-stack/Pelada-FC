@@ -1,0 +1,8 @@
+PELADA FC
+
+1. Teste abrindo index.html no computador.
+2. Para usar no celular como app, publique todos os arquivos deste pacote usando GitHub Pages (HTTPS).
+3. No GitHub, crie um repositorio publico, envie os arquivos para a raiz e escolha Settings > Pages > Deploy from a branch > main > / (root).
+4. Abra o link gerado no navegador do celular e escolha a opcao de instalar/adicionar a tela inicial.
+5. Os dados ficam salvos somente em cada navegador. Use Exportar dados para backup.
+6. O cronometro nao continua apos fechar completamente o app.

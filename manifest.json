@@ -1,0 +1,24 @@
+{
+  "name": "Pelada FC - Organizador de Peladas",
+  "short_name": "Pelada FC",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#10251b",
+  "theme_color": "#10251b",
+  "description": "Sorteio de times, partida de 7 minutos, gols, assistências e ranking.",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
